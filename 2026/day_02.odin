@@ -21,6 +21,7 @@ main :: proc() {
   fmt.printfln("Part 2: %v", solve_2(str))
 }
 
+@(private="file")
 solve_1 :: proc(input: string) -> int {
   waypoints := make_waypoints()
 
@@ -34,6 +35,7 @@ solve_1 :: proc(input: string) -> int {
   return result
 }
 
+@(private="file")
 solve_2 :: proc(input: string) -> int {
   waypoints := make_waypoints()
 
