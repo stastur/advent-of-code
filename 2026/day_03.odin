@@ -67,7 +67,7 @@ is_square_rotated :: proc(grid: []string, x, y: int, dx, dy: int) -> bool {
     { -dy,  dx },
     { -dx, -dy },
   }
-  
+
   cx := x
   cy := y
   for delta in deltas {

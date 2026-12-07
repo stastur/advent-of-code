@@ -30,7 +30,7 @@ main :: proc() {
   slice.sort_by(keys, proc(a, b: int) -> bool {
     counts := cast(^map[int]int)context.user_ptr
     return counts[b] < counts[a]
-  }) 
+  })
 
   part1 := 1
   for n in keys[:3] do part1 *= n

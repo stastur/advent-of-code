@@ -53,11 +53,11 @@ solve_2 :: proc(input: string) -> int {
 
     transition := get_distance(next, pos, waypoints)
     length := (counts[next] - 1) * len(waypoints)
-    result += transition + length 
+    result += transition + length
     pos = next
   }
 
-  return result 
+  return result
 }
 
 make_waypoints :: proc() -> map[rune]int {

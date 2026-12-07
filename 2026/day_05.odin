@@ -19,7 +19,6 @@ main :: proc() {
   fmt.printfln("Part 2: %v", solve_2(str))
 }
 
-
 apply_instruction :: proc(value: int, instr: string) -> int {
   value := value
 
@@ -46,7 +45,7 @@ apply_instruction :: proc(value: int, instr: string) -> int {
     s, _ := strings.replace_all(strconv.write_int(buf[:], i64(value), 10), old, new, context.temp_allocator)
     value, _ = strconv.parse_int(s)
   } else {
-    digit := to_int(instr[1]) 
+    digit := to_int(instr[1])
     value = value * 10 + digit
   }
 
@@ -93,7 +92,7 @@ solve_2 :: proc(input: string) -> int {
       if next not_in values {
         values[next] = true
         append(&next_values, next)
-      } 
+      }
     }
   }
 
